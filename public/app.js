@@ -1,5 +1,5 @@
-const SUPABASE_URL = ""; // 部署后填写项目 URL
-const SUPABASE_ANON_KEY = ""; // 仅填写 anon/public key，绝不可放 service_role key
+const SUPABASE_URL = "sb_publishable_Seen5a_HaJftIoiAHzNyUw_DLCn_zbm"; // 部署后填写项目 URL
+const SUPABASE_ANON_KEY = "sb_publishable_Seen5a_HaJftIoiAHzNyUw_DLCn_zbm"; // 仅填写 anon/public key，绝不可放 service_role key
 const $ = id => document.getElementById(id);
 let currentTab="all", rows=[];
 const sample=[
