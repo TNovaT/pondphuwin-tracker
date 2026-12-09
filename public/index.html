@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#78d5c2"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/icon-192.png">
+<title>PondPhuwin × Permpoon Tracker</title>
+<style>
+:root{--mint:#78d5c2;--sky:#6bb5ed;--ink:#315568;--muted:#7895a2;--paper:#f8fffd;--line:#dcefe9}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#effcf7,#f0f7ff 70%,#fbfffe);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+main{max-width:980px;margin:auto;padding:18px 14px 48px}.hero{padding:24px;border-radius:24px;background:linear-gradient(120deg,#b9eee1,#c7e4ff);box-shadow:0 8px 24px #7aa9b522}.hero h1{margin:0 0 8px;font-size:25px}.hero p{margin:0;color:#52788a}.pill{display:inline-block;background:#ffffffb8;border-radius:99px;padding:6px 11px;font-size:11px;margin-top:13px}
+nav{display:flex;gap:8px;overflow:auto;padding:14px 0}button,input,select{font:inherit}nav button,.btn{border:0;border-radius:13px;padding:10px 14px;background:#fff;color:var(--ink);font-weight:700;white-space:nowrap}nav button.active,.btn.primary{background:var(--mint)}.panel{background:#ffffffd9;border:1px solid var(--line);border-radius:18px;padding:16px;margin:10px 0;box-shadow:0 4px 18px #80b9ad12}.toolbar{display:flex;gap:8px;flex-wrap:wrap}.toolbar input,.toolbar select{min-width:0;flex:1;border:1px solid var(--line);border-radius:11px;padding:10px;background:white;color:var(--ink)}.muted{color:var(--muted);font-size:12px;line-height:1.6}.feed{display:grid;gap:10px}.item{padding:14px;border:1px solid var(--line);border-radius:15px;background:#fff}.item h3{margin:0 0 7px;font-size:15px}.meta{font-size:11px;color:var(--muted);margin-bottom:8px}.item a{color:#398a83;font-weight:700;text-decoration:none}.tag{display:inline-block;background:#e9f8f3;border-radius:99px;padding:4px 8px;font-size:10px;margin-right:5px}.empty{text-align:center;padding:30px 12px;color:var(--muted)}.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:10px}.wall .item{min-height:115px}.hidden{display:none!important}footer{text-align:center;color:var(--muted);font-size:11px;padding:20px 5px}
+</style>
+</head>
+<body><main>
+<header class="hero"><h1>🐻 PondPhuwin × Permpoon</h1><p>Mint Green × Sky Blue · Fan-made public tracker</p><span class="pill">公开资讯整理 · 不代表艺人官方</span></header>
+<nav id="tabs"><button data-tab="all" class="active">最新动态</button><button data-tab="pond">Pond</button><button data-tab="phuwin">Phuwin</button><button data-tab="permpoon">Permpoon</button><button data-tab="archive">历史档案</button><button data-tab="photos">照片墙</button><button data-tab="videos">视频墙</button></nav>
+<section class="panel"><div class="toolbar"><input id="search" placeholder="搜索关键词 / 日期 YYYY-MM-DD"><select id="platform"><option value="">所有平台</option><option>YouTube</option><option>Instagram</option><option>X</option><option>TikTok</option><option>News</option><option>Fan</option></select><button class="btn primary" id="refresh">刷新公开动态 ↻</button></div><p class="muted" id="status">正在连接数据源…</p></section>
+<section id="feed" class="feed"></section>
+<section id="wall" class="wall hidden"></section>
+<section class="panel"><h3>📌 官方公开入口</h3><p class="muted">平台限制可能影响自动读取。以下入口可直接查看原始公开内容。</p><div class="toolbar"><a href="https://www.youtube.com/results?search_query=Pond+Phuwin" target="_blank">YouTube 搜索 ↗</a><a href="https://www.instagram.com/pondphuwin/" target="_blank">Instagram ↗</a><a href="https://x.com/search?q=PondPhuwin" target="_blank">X 搜索 ↗</a><a href="https://www.tiktok.com/search?q=PondPhuwin" target="_blank">TikTok 搜索 ↗</a><a href="https://www.gmm-tv.com/" target="_blank">GMMTV ↗</a></div></section>
+<footer>粉丝制作项目。Permpoon 的虚拟家庭日记属于粉丝创作；官方吉祥物信息与粉丝设定分开展示。请尊重艺人隐私，不收集私人位置或未公开行程。</footer>
+</main>
+<script type="module" src="./app.js"></script></body></html>
